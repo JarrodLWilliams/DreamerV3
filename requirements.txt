@@ -1,21 +1,60 @@
-# Core ML / RL libraries
-torch==2.4.1               # compatible with macOS M1/M2/M3 via pip
-numpy==1.23.5              # matches Gym 0.22 and older code
-protobuf==3.20.0
-
-# Environments
-gym==0.22.0                # original Gym for DreamerV3
-# dm_control==1.0.9           # keep original version, requires OpenGL setup
-mujoco==2.3.5
+absl-py==2.4.0
+attrs==25.4.0
+certifi==2026.1.4
+charset-normalizer==3.4.4
+cloudpickle==3.1.2
+contourpy==1.3.2
 crafter==1.8.0
-# memory_maze==1.0.3
-
-# Visualization / logging
-matplotlib>=3.7.2           # prebuilt wheel for Python 3.11 / macOS
-tensorboard==2.17.1
-moviepy==1.0.3
-
-# Utility
+cycler==0.12.1
+decorator==4.4.2
+dm-control==1.0.9
+dm-env==1.6
+dm-tree==0.1.9
 einops==0.3.0
-ruamel.yaml==0.17.4
+filelock==3.21.0
+fonttools==4.61.1
+fsspec==2026.2.0
+glfw==2.10.0
+grpcio==1.78.0
+gym==0.22.0
+gym-notices==0.1.0
+idna==3.11
+ImageIO==2.37.2
+imageio-ffmpeg==0.6.0
+Jinja2==3.1.6
+kiwisolver==1.4.9
+labmaze==1.0.6
+llvmlite==0.46.0
+lxml==6.0.2
+Markdown==3.10.2
+MarkupSafe==3.0.3
+matplotlib==3.10.8
+memory-maze==1.0.3
+moviepy==1.0.3
+mpmath==1.3.0
+mujoco==2.3.5
+networkx==3.6.1
+numba==0.63.1
+numpy==1.23.5
 opencv-python==4.7.0.72
+opensimplex==0.4.5.1
+packaging==26.0
+pillow==12.1.1
+proglog==0.1.12
+protobuf==3.20.0
+PyOpenGL==3.1.10
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+requests==2.32.5
+ruamel.yaml==0.17.4
+scipy==1.15.3
+six==1.17.0
+sympy==1.14.0
+tensorboard==2.17.1
+tensorboard-data-server==0.7.2
+torch==2.4.1
+tqdm==4.67.3
+typing_extensions==4.15.0
+urllib3==2.6.3
+Werkzeug==3.1.5
+wrapt==2.1.1
