@@ -1,14 +1,21 @@
-torch==2.4.1
-matplotlib==3.5.0
-ruamel.yaml==0.17.4
-moviepy==1.0.3
-einops==0.3.0
+# Core ML / RL libraries
+torch==2.4.1               # compatible with macOS M1/M2/M3 via pip
+numpy==1.23.5              # matches Gym 0.22 and older code
 protobuf==3.20.0
-gym==0.22.0
+
+# Environments
+gym==0.22.0                # original Gym for DreamerV3
+# dm_control==1.0.9           # keep original version, requires OpenGL setup
 mujoco==2.3.5
-dm_control==1.0.9
-memory_maze==1.0.3
 crafter==1.8.0
-opencv-python==4.7.0.72
-numpy==1.23.5
+# memory_maze==1.0.3
+
+# Visualization / logging
+matplotlib>=3.7.2           # prebuilt wheel for Python 3.11 / macOS
 tensorboard==2.17.1
+moviepy==1.0.3
+
+# Utility
+einops==0.3.0
+ruamel.yaml==0.17.4
+opencv-python==4.7.0.72

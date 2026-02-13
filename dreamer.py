@@ -3,6 +3,7 @@ import functools
 import os
 import pathlib
 import sys
+import gym
 
 os.environ["MUJOCO_GL"] = "osmesa"
 
@@ -185,7 +186,6 @@ def make_env(config, mode, id):
         env = wrappers.OneHotAction(env)
     elif suite == "crafter":
         import envs.crafter as crafter
-
         env = crafter.Crafter(task, config.size, seed=config.seed + id)
         env = wrappers.OneHotAction(env)
     elif suite == "minecraft":
